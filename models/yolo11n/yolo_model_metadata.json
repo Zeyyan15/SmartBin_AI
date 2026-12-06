@@ -1,0 +1,38 @@
+{
+    "project": "SmartBin AI",
+    "model_name": "YOLO11n",
+    "task": "object_detection",
+    "input_size": [
+        640,
+        640
+    ],
+    "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+    ],
+    "class_to_id": {
+        "cardboard": 0,
+        "glass": 1,
+        "metal": 2,
+        "paper": 3,
+        "plastic": 4,
+        "trash": 5
+    },
+    "source_dataset": "Roboflow Universe - TrashNet: A set of annotated images of trash",
+    "source_url": "https://universe.roboflow.com/polygence-project/trashnet-a-set-of-annotated-images-of-trash-that-can-be-used-for-object-detection",
+    "roboflow_workspace": "polygence-project",
+    "roboflow_project": "trashnet-a-set-of-annotated-images-of-trash-that-can-be-used-for-object-detection",
+    "roboflow_version": 8,
+    "roboflow_format": "yolov11",
+    "classification_dataset": "Kaggle feyzazkefe/trashnet (kept separate; no bounding boxes)",
+    "notes": [
+        "This is a bounding-box object detector.",
+        "Kaggle classification images were not mixed into YOLO training.",
+        "Real webcam performance must be tested separately.",
+        "Preserve existing proximity gating and hardware safety logic."
+    ]
+}

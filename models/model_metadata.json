@@ -1,0 +1,20 @@
+{
+  "project": "SmartBin AI",
+  "architecture": "MobileNetV2 transfer learning",
+  "input_size": [
+    224,
+    224
+  ],
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "test_accuracy": 0.8263157606124878,
+  "test_loss": 0.5158792734146118,
+  "initial_confidence_threshold": 0.7,
+  "threshold_note": "Starting placeholder only; calibrate with real webcam examples."
+}

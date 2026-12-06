@@ -1,0 +1,15 @@
+tensorflow
+numpy
+pandas
+Pillow
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+streamlit
+fastapi
+uvicorn[standard]
+pyserial
+python-multipart
+plotly
+streamlit-autorefresh

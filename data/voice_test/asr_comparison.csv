@@ -1,0 +1,41 @@
+engine,model,filename,reference,transcript,wer_percentage,substitutions,deletions,insertions,transcription_time,expected_command,detected_command,command_correct,similarity,match_type
+OpenAI Whisper,base.en,sample_01.wav,Open the lid,in the lead.,66.67,2,0,0,1.99,OPEN,UNKNOWN,False,0.2754,REJECTED
+OpenAI Whisper,base.en,sample_02.wav,Close the lid,Close the lid.,0.0,0,0,0,0.982,CLOSE,CLOSE,True,1.0,EXACT
+OpenAI Whisper,base.en,sample_03.wav,What is the status,What is this status?,25.0,1,0,0,0.838,STATUS,STATUS,True,0.8156,SEMANTIC
+OpenAI Whisper,base.en,sample_04.wav,Identify the waste,Identify the waves.,33.33,1,0,0,0.985,IDENTIFY,UNKNOWN,False,0.3138,REJECTED
+OpenAI Whisper,base.en,sample_05.wav,Is the bin full,Is the bin full?,0.0,0,0,0,1.14,STATUS,STATUS,True,1.0,EXACT
+OpenAI Whisper,base.en,sample_06.wav,Open the dustbin,Open the dustbin.,0.0,0,0,0,0.86,OPEN,OPEN,True,1.0,EXACT
+OpenAI Whisper,base.en,sample_07.wav,Close the dustbin,Nose the dustbin.,33.33,1,0,0,0.777,CLOSE,UNKNOWN,False,0.7632,REJECTED
+OpenAI Whisper,base.en,sample_08.wav,Tell me the last waste detected,Tell me the last waste detected.,0.0,0,0,0,0.914,LAST_WASTE,LAST_WASTE,True,0.9829,SEMANTIC
+OpenAI Whisper,base.en,sample_09.wav,What type of waste is this,What type of waste is this?,0.0,0,0,0,0.858,IDENTIFY,IDENTIFY,True,1.0,EXACT
+OpenAI Whisper,base.en,sample_10.wav,Check the bin status,Check the bin status,0.0,0,0,0,0.798,STATUS,STATUS,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_01.wav,Open the lid,in the lid,33.33,1,0,0,2.528,OPEN,OPEN,True,0.7503,SEMANTIC
+OpenAI Whisper,small.en,sample_02.wav,Close the lid,Close the lid.,0.0,0,0,0,2.296,CLOSE,CLOSE,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_03.wav,What is the status,What is the status?,0.0,0,0,0,2.465,STATUS,STATUS,True,0.8593,SEMANTIC
+OpenAI Whisper,small.en,sample_04.wav,Identify the waste,Identify the vase.,33.33,1,0,0,2.741,IDENTIFY,UNKNOWN,False,0.4839,REJECTED
+OpenAI Whisper,small.en,sample_05.wav,Is the bin full,Is the bin full?,0.0,0,0,0,2.404,STATUS,STATUS,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_06.wav,Open the dustbin,Open the dustbin.,0.0,0,0,0,2.405,OPEN,OPEN,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_07.wav,Close the dustbin,Close the dustbin.,0.0,0,0,0,2.56,CLOSE,CLOSE,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_08.wav,Tell me the last waste detected,Tell me the last waste detected.,0.0,0,0,0,2.859,LAST_WASTE,LAST_WASTE,True,0.9829,SEMANTIC
+OpenAI Whisper,small.en,sample_09.wav,What type of waste is this,What type of waste is this?,0.0,0,0,0,2.91,IDENTIFY,IDENTIFY,True,1.0,EXACT
+OpenAI Whisper,small.en,sample_10.wav,Check the bin status,Check the bin status.,0.0,0,0,0,2.739,STATUS,STATUS,True,1.0,EXACT
+Faster-Whisper,base.en,sample_01.wav,Open the lid,When the lid...,33.33,1,0,0,0.932,OPEN,UNKNOWN,False,0.6933,REJECTED
+Faster-Whisper,base.en,sample_02.wav,Close the lid,Close the lid.,0.0,0,0,0,0.839,CLOSE,CLOSE,True,1.0,EXACT
+Faster-Whisper,base.en,sample_03.wav,What is the status,What is the status?,0.0,0,0,0,0.799,STATUS,STATUS,True,0.8593,SEMANTIC
+Faster-Whisper,base.en,sample_04.wav,Identify the waste,Identify the waves.,33.33,1,0,0,0.803,IDENTIFY,UNKNOWN,False,0.3138,REJECTED
+Faster-Whisper,base.en,sample_05.wav,Is the bin full,Is the bin full?,0.0,0,0,0,0.785,STATUS,STATUS,True,1.0,EXACT
+Faster-Whisper,base.en,sample_06.wav,Open the dustbin,Open the dustbin,0.0,0,0,0,0.778,OPEN,OPEN,True,1.0,EXACT
+Faster-Whisper,base.en,sample_07.wav,Close the dustbin,Nose the dustbin.,33.33,1,0,0,0.794,CLOSE,UNKNOWN,False,0.7632,REJECTED
+Faster-Whisper,base.en,sample_08.wav,Tell me the last waste detected,Tell me the last waste detected.,0.0,0,0,0,0.811,LAST_WASTE,LAST_WASTE,True,0.9829,SEMANTIC
+Faster-Whisper,base.en,sample_09.wav,What type of waste is this,What type of waste is this?,0.0,0,0,0,0.797,IDENTIFY,IDENTIFY,True,1.0,EXACT
+Faster-Whisper,base.en,sample_10.wav,Check the bin status,Check the bin status,0.0,0,0,0,0.815,STATUS,STATUS,True,1.0,EXACT
+Faster-Whisper,small.en,sample_01.wav,Open the lid,in the lid,33.33,1,0,0,2.076,OPEN,OPEN,True,0.7503,SEMANTIC
+Faster-Whisper,small.en,sample_02.wav,Close the lid,Close the lid.,0.0,0,0,0,2.005,CLOSE,CLOSE,True,1.0,EXACT
+Faster-Whisper,small.en,sample_03.wav,What is the status,What is the status?,0.0,0,0,0,1.999,STATUS,STATUS,True,0.8593,SEMANTIC
+Faster-Whisper,small.en,sample_04.wav,Identify the waste,Identify the waste.,0.0,0,0,0,1.991,IDENTIFY,IDENTIFY,True,1.0,EXACT
+Faster-Whisper,small.en,sample_05.wav,Is the bin full,Is the bin full?,0.0,0,0,0,2.036,STATUS,STATUS,True,1.0,EXACT
+Faster-Whisper,small.en,sample_06.wav,Open the dustbin,Open the dustbin.,0.0,0,0,0,2.143,OPEN,OPEN,True,1.0,EXACT
+Faster-Whisper,small.en,sample_07.wav,Close the dustbin,Close the dustbin.,0.0,0,0,0,2.1,CLOSE,CLOSE,True,1.0,EXACT
+Faster-Whisper,small.en,sample_08.wav,Tell me the last waste detected,Tell me the last waste detected.,0.0,0,0,0,2.058,LAST_WASTE,LAST_WASTE,True,0.9829,SEMANTIC
+Faster-Whisper,small.en,sample_09.wav,What type of waste is this,What type of waste is this?,0.0,0,0,0,2.103,IDENTIFY,IDENTIFY,True,1.0,EXACT
+Faster-Whisper,small.en,sample_10.wav,Check the bin status,Take the bin status,25.0,1,0,0,2.066,STATUS,STATUS,True,0.8831,SEMANTIC

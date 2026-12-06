@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# Database and logs
+data/*.db
+logs/*
+!logs/.gitkeep
+
+# Model artifacts
+models/*.keras
+!models/smartbin_mobilenetv2.keras
+models/yolo11n/smartbin_yolo11n.pt
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# PlatformIO
+arduino/.pio/
+arduino/.cache/
